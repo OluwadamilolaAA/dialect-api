@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/dialect-api/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/dialect-api/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/dialect-api",
+  "projects": {
+    "dialect-api": {
+      "type": "application",
+      "root": "apps/dialect-api",
+      "entryFile": "main",
+      "sourceRoot": "apps/dialect-api/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/dialect-api/tsconfig.app.json"
+      }
+    },
+    "dialect-auth": {
+      "type": "application",
+      "root": "apps/dialect-auth",
+      "entryFile": "main",
+      "sourceRoot": "apps/dialect-auth/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/dialect-auth/tsconfig.app.json"
+      }
+    },
+    "dialect-user": {
+      "type": "application",
+      "root": "apps/dialect-user",
+      "entryFile": "main",
+      "sourceRoot": "apps/dialect-user/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/dialect-user/tsconfig.app.json"
+      }
+    },
+    "packages": {
+      "type": "library",
+      "root": "libs/packages",
+      "entryFile": "index",
+      "sourceRoot": "libs/packages/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/packages/tsconfig.lib.json"
+      }
+    }
+  }
+}
